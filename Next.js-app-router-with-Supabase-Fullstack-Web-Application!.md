@@ -1,0 +1,1 @@
+Next.js 14버전의 app router와 Supabase를 활용해 Fullstack Web Application을 만들면서 나오는 인사이트를 정리합니다. 
