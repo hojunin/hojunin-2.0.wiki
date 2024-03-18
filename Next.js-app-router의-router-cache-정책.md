@@ -1,0 +1,15 @@
+## 개념
+next.js 서버가 특정 페이지를 요청받았을 때 페이지를 그리는 연산을 할 것인지, 이전에 그려둔 페이지 캐시에서 꺼내 보여줄 것인지를 결정하는 정책
+
+dynamic : cache 정책을 정한다. 
+dynamicParams : 
+revalidate : 캐시되어있더라도 새롭게 그릴 인터벌을 정한다.
+
+## 방법
+페이지 수준에서 export하면 된다. 
+
+```tsx
+export const dynamic = 'error';
+export const dynamicParams = false;
+export const revalidate = 3600;
+```
