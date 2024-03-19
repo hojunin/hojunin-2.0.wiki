@@ -13,3 +13,6 @@ export const dynamic = 'error';
 export const dynamicParams = false;
 export const revalidate = 3600;
 ```
+
+## Reference
+[Next.js 사이트](https://nextjs.org/docs/app/api-reference/file-conventions/route-segment-config)
