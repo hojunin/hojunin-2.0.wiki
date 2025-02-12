@@ -16,7 +16,21 @@ export const revalidate = 3600;
 
 ## Reference
 [Next.js 사이트](https://nextjs.org/docs/app/api-reference/file-conventions/route-segment-config)
-
+```mermaid
+graph TD;
+    A[/project/] --> B[/src/];
+    B --> C[/components/];
+    C --> D[Header.js];
+    C --> E[Footer.js];
+    B --> F[/utils/];
+    F --> G[helper.js];
+    A --> H[/assets/];
+    H --> I[/images/];
+    I --> J[logo.png];
+    H --> K[/styles/];
+    K --> L[main.css];
+    A --> M[README.md];
+```
 ```mermaid
 architecture-beta
     group api(cloud)[API]
