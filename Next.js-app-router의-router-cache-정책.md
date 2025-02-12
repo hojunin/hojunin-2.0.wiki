@@ -18,7 +18,6 @@ export const revalidate = 3600;
 [Next.js 사이트](https://nextjs.org/docs/app/api-reference/file-conventions/route-segment-config)
 ```mermaid
 graph TD;
-graph TD;
     subgraph project
         subgraph src
             subgraph components
